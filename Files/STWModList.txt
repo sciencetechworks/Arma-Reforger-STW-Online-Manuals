@@ -68,7 +68,9 @@ https://reforger.armaplatform.com/workshop/69F415A5B15EC350
 # REAPER_RHIB
 https://reforger.armaplatform.com/workshop/6934F9C61CE24DE5
 # SamCruiser
---https://reforger.armaplatform.com/workshop/5A3C2015E2D1E5E1NO
+https://reforger.armaplatform.com/workshop/5A3C2015E2D1E5E1
+# TOWYarsICBM
+https://reforger.armaplatform.com/workshop/5BA75A0000000001
 ## ##
 ## MISC ##
 # PhysiksCIVTRAFFIC
@@ -84,9 +86,11 @@ https://reforger.armaplatform.com/workshop/6AC762C5A6C76568
 # DWP_Weather
 --https://reforger.armaplatform.com/workshop/6954F3B92541BF37NO
 # Atmospheric Weather Mod
-https://reforger.armaplatform.com/workshop/64ED6553B8AF6B62
+--https://reforger.armaplatform.com/workshop/64ED6553B8AF6B62NO
 # EO HDR 10
-https://reforger.armaplatform.com/workshop/697D645290BC3D70
+--https://reforger.armaplatform.com/workshop/697D645290BC3D70NO
+# Dynamic Weather Mod
+--https://reforger.armaplatform.com/workshop/6A0EE1A1D5261244NO
 #Recondos Accessible Packs
 https://reforger.armaplatform.com/workshop/69D749AA6B0012EB
 # Attachment Framework
@@ -120,13 +124,15 @@ https://reforger.armaplatform.com/workshop/68D40B4560B0AF78
 # Cupcakes Stance Indicator
 https://reforger.armaplatform.com/workshop/6A17052EE15B48D9
 # Unrestricted Save Loadout
-https://reforger.armaplatform.com/workshop/67393922C71B26CC
+--https://reforger.armaplatform.com/workshop/67393922C71B26CCNO
 # Wirecutters 2
 https://reforger.armaplatform.com/workshop/62F364B35E9B51B0
 # Taser 7
 --https://reforger.armaplatform.com/workshop/68604279A6674309NO
 # Bacon Loadout Editor
 https://reforger.armaplatform.com/workshop/606B100247F5C709
+# 2HGZ-LoadoutManager
+--https://reforger.armaplatform.com/workshop/69D1538F69517FE3NO
 # Attachment Framework
 --https://reforger.armaplatform.com/workshop/645F08FA9E7CDEDENO
 # AKI_Core
@@ -136,7 +142,7 @@ https://reforger.armaplatform.com/workshop/612F512CD4CB21D5
 # No Weapon Drop Unconscious
 --https://reforger.armaplatform.com/workshop/60612C225328522ENO
 # COALITION Squad Interface
---https://reforger.armaplatform.com/workshop/5B0D1E4380971EBDNO
+https://reforger.armaplatform.com/workshop/5B0D1E4380971EBD
 # SpaceCore
 --https://reforger.armaplatform.com/workshop/5E389BB9F58B79A6NO
 # Units Map Markers ver 2.0
@@ -198,17 +204,17 @@ https://reforger.armaplatform.com/workshop/6F17A5CBF64BF4A6
 # Ambiance - Random RHS Flybys
 --https://reforger.armaplatform.com/workshop/66E4BB51C8A190A1NO
 # GMTasksAndTriggerLinks
-https://reforger.armaplatform.com/workshop/6B29A001A17E4C01
+--https://reforger.armaplatform.com/workshop/6B29A001A17E4C01NO
 # GM Easy Loot Config
-https://reforger.armaplatform.com/workshop/DAA6B41C82174B38
+--https://reforger.armaplatform.com/workshop/DAA6B41C82174B38NO
 # GM Axis Placement
-https://reforger.armaplatform.com/workshop/27B99420DC33D91A
+--https://reforger.armaplatform.com/workshop/27B99420DC33D91ANO
 # TAI-TacticalIdentity
 --https://reforger.armaplatform.com/workshop/7DD1249F73273FC2NO
 # FMMetabolism2
-https://reforger.armaplatform.com/workshop/6873379A1A8B08F2
+--https://reforger.armaplatform.com/workshop/6873379A1A8B08F2NO
 # SEGGMMetabolism2
-https://reforger.armaplatform.com/workshop/6AB51B3A14D6202A
+--https://reforger.armaplatform.com/workshop/6AB51B3A14D6202ANO
 ## ##
 
 ## ACE ##
@@ -235,7 +241,7 @@ https://reforger.armaplatform.com/workshop/606C369BAC3F6CC3
 ## ##
 ## WEAPONS ##
 # M4 Block II and URG-I
-https://reforger.armaplatform.com/workshop/5AB890B71D748750
+--https://reforger.armaplatform.com/workshop/5AB890B71D748750NO
 # MM HK417
 https://reforger.armaplatform.com/workshop/6868487826E1BFF1
 # Compact Support Kits
@@ -290,7 +296,7 @@ https://reforger.armaplatform.com/workshop/68996556700D5CA1
 # Minus Building Pack
 --https://reforger.armaplatform.com/workshop/672166DE5926F11FNO
 # Chernarus Minus
-https://reforger.armaplatform.com/workshop/665D1AA55B5D8076
+--https://reforger.armaplatform.com/workshop/665D1AA55B5D8076NO
 # Nizla Island
 --https://reforger.armaplatform.com/workshop/65670680EE0D7802NO
 # Brit Props
@@ -333,6 +339,8 @@ https://reforger.armaplatform.com/workshop/597697D81A1EA202
 --https://reforger.armaplatform.com/workshop/6AAC9DC43D6FD091NO
 ## ##
 ## STW ##
+# STWCombatHelipadsLight
+https://reforger.armaplatform.com/workshop/6A2C8C45F744CB17
 # STW Experience
 https://reforger.armaplatform.com/workshop/6A0A3E8B6A9C0719
 # STW Weapons
@@ -345,7 +353,6 @@ https://reforger.armaplatform.com/workshop/69F5566BFE90EF98
 --https://reforger.armaplatform.com/workshop/69F662416CF0D216NO
 # STW Comeback
 https://reforger.armaplatform.com/workshop/6A77550D676332F3
-
 # STW Mobile Spawn
 https://reforger.armaplatform.com/workshop/6A99532A794BA9B4
 # STWBasesGenerator
@@ -408,7 +415,10 @@ https://reforger.armaplatform.com/workshop/6AC5241E64023F18
 https://reforger.armaplatform.com/workshop/6AC524796995D6B8
 # STWBlowUpMission
 https://reforger.armaplatform.com/workshop/6B02CE9D6625EDE3
+STWBlowUpMission
 # STWBlowUpMissionDACIntegration
 https://reforger.armaplatform.com/workshop/6B03157672EB2E6E
 # STWBlowUpSpecialForcesIntegration
 https://reforger.armaplatform.com/workshop/6B03758453044FC7
+# STWCHelipadsLCKnowledgeAdapter
+https://reforger.armaplatform.com/workshop/6B1942DB439494DF

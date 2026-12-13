@@ -14,12 +14,15 @@ ul,ol { padding-left:1.35rem; } li { margin:.45rem 0; } code { padding:.08rem .3
    shared theme authoritative while those old rules remain in place. */
 :root { --ink:#12202c !important; --muted:#536371 !important; --paper:#f3f6f7 !important; --panel:#fff !important; --line:#d6e0e4 !important; --accent:#197a75 !important; --green:#a9e8df !important; --dark:#123846 !important; }
 body { background:#f3f6f7 !important; color:#12202c !important; font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif !important; }
-main { max-width:1080px !important; margin:auto !important; padding:0 24px 64px !important; }
+main { width:100% !important; max-width:none !important; margin:0 !important; padding:0 24px 64px !important; }
 header { margin:0 -24px !important; padding:4.5rem max(24px,calc((100vw - 1032px) / 2)) 4rem !important; border:0 !important; color:#fff !important; background:linear-gradient(125deg,#102b3a,#17656a) !important; box-shadow:none !important; }
 h1 { margin:0 !important; font-size:clamp(2.4rem,7vw,4.8rem) !important; } h2 { margin:0 0 1rem !important; color:#123846 !important; font-size:clamp(1.45rem,3vw,2.2rem) !important; } h3 { color:#123846 !important; }
 .eyebrow,.kicker { color:#a9e8df !important; } .lead { color:#e1f4f1 !important; } .small { color:#536371 !important; }
 section,.callout,.contact { border-color:#d6e0e4 !important; border-radius:14px !important; background:#fff !important; box-shadow:0 4px 18px #2740570a !important; }
 .callout,.note { border-left-color:#197a75 !important; background:#e8f6f3 !important; } .warning,.warn { border-left-color:#9a6114 !important; background:#fff7e9 !important; }
+header { display:block !important; margin:0 !important; padding:4.5rem 24px 4rem !important; }
+header > * { display:block !important; width:100% !important; max-width:1032px !important; margin-left:auto !important; margin-right:auto !important; }
+header .lead { max-width:760px !important; white-space:normal !important; }
 a { color:#096c70 !important; } code,pre { color:#12202c !important; background:#edf2f6 !important; } th { color:#254154 !important; background:#f1f6f8 !important; }
 @media (max-width:600px) { main { padding:0 14px 42px !important; } header { margin:0 -14px !important; padding:3rem 14px !important; } }
 .community { display:flex; align-items:center; gap:1.5rem; flex-wrap:wrap; }

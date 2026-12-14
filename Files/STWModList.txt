@@ -73,6 +73,8 @@ https://reforger.armaplatform.com/workshop/5A3C2015E2D1E5E1
 https://reforger.armaplatform.com/workshop/5BA75A0000000001
 ## ##
 ## MISC ##
+# S-231RadioTowers
+--https://reforger.armaplatform.com/workshop/6B1A24A00919B1D2NO
 # PhysiksCIVTRAFFIC
 --https://reforger.armaplatform.com/workshop/6ADEEA5C1FD3ABBCNO
 # Were You Raised In A Barn
@@ -204,7 +206,7 @@ https://reforger.armaplatform.com/workshop/6F17A5CBF64BF4A6
 # Ambiance - Random RHS Flybys
 --https://reforger.armaplatform.com/workshop/66E4BB51C8A190A1NO
 # GMTasksAndTriggerLinks
---https://reforger.armaplatform.com/workshop/6B29A001A17E4C01NO
+https://reforger.armaplatform.com/workshop/6B29A001A17E4C01
 # GM Easy Loot Config
 --https://reforger.armaplatform.com/workshop/DAA6B41C82174B38NO
 # GM Axis Placement
@@ -422,3 +424,9 @@ https://reforger.armaplatform.com/workshop/6B03157672EB2E6E
 https://reforger.armaplatform.com/workshop/6B03758453044FC7
 # STWCHelipadsLCKnowledgeAdapter
 https://reforger.armaplatform.com/workshop/6B1942DB439494DF
+# STWStealVehicleMission
+https://reforger.armaplatform.com/workshop/6B1A6B273FF4E40D
+# STWStealVehDACInt
+https://reforger.armaplatform.com/workshop/6B1A6BCE69423203
+# STWAmbush
+https://reforger.armaplatform.com/workshop/6B1C6E71674766D0

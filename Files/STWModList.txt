@@ -73,6 +73,8 @@ https://reforger.armaplatform.com/workshop/5A3C2015E2D1E5E1
 https://reforger.armaplatform.com/workshop/5BA75A0000000001
 ## ##
 ## MISC ##
+# WCS Armbands
+https://reforger.armaplatform.com/workshop/61E42AE6714A3CC2
 # S-231RadioTowers
 --https://reforger.armaplatform.com/workshop/6B1A24A00919B1D2NO
 # PhysiksCIVTRAFFIC
@@ -430,3 +432,5 @@ https://reforger.armaplatform.com/workshop/6B1A6B273FF4E40D
 https://reforger.armaplatform.com/workshop/6B1A6BCE69423203
 # STWAmbush
 https://reforger.armaplatform.com/workshop/6B1C6E71674766D0
+# STWAmbushMinefieldsIntegrat
+https://reforger.armaplatform.com/workshop/6B1E700D6D499E8F

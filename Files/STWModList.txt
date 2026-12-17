@@ -434,3 +434,5 @@ https://reforger.armaplatform.com/workshop/6B1A6BCE69423203
 https://reforger.armaplatform.com/workshop/6B1C6E71674766D0
 # STWAmbushMinefieldsIntegrat
 https://reforger.armaplatform.com/workshop/6B1E700D6D499E8F
+# STWCZoneParatroopInt
+https://reforger.armaplatform.com/workshop/6B22C633639D5C41

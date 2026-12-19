@@ -70,7 +70,7 @@ https://reforger.armaplatform.com/workshop/6934F9C61CE24DE5
 # SamCruiser
 https://reforger.armaplatform.com/workshop/5A3C2015E2D1E5E1
 # TOWYarsICBM
-https://reforger.armaplatform.com/workshop/5BA75A0000000001
+--https://reforger.armaplatform.com/workshop/5BA75A0000000001NO
 ## ##
 ## MISC ##
 # WCS Armbands
@@ -126,11 +126,11 @@ https://reforger.armaplatform.com/workshop/65713041DA0A9B3F
 # GM Markers
 https://reforger.armaplatform.com/workshop/68D40B4560B0AF78
 # Cupcakes Stance Indicator
-https://reforger.armaplatform.com/workshop/6A17052EE15B48D9
+--https://reforger.armaplatform.com/workshop/6A17052EE15B48D9NO
 # Unrestricted Save Loadout
 --https://reforger.armaplatform.com/workshop/67393922C71B26CCNO
 # Wirecutters 2
-https://reforger.armaplatform.com/workshop/62F364B35E9B51B0
+--https://reforger.armaplatform.com/workshop/62F364B35E9B51B0NO
 # Taser 7
 --https://reforger.armaplatform.com/workshop/68604279A6674309NO
 # Bacon Loadout Editor
@@ -152,7 +152,7 @@ https://reforger.armaplatform.com/workshop/5B0D1E4380971EBD
 # Units Map Markers ver 2.0
 https://reforger.armaplatform.com/workshop/5EF682D62FB99DC8
 # Hold Your Breath
-https://reforger.armaplatform.com/workshop/672EE3CC8A605F28
+--https://reforger.armaplatform.com/workshop/672EE3CC8A605F28NO
 # WHAT- Auto Earplugs
 --https://reforger.armaplatform.com/workshop/6858992BB34FC1B0NO
 # Rayzi Utils
@@ -376,7 +376,7 @@ https://reforger.armaplatform.com/workshop/6A28B1B15F7A455F
 # STW Mine Fields
 https://reforger.armaplatform.com/workshop/69FE5939649668A2
 # STW Task Commander
---https://reforger.armaplatform.com/workshop/6A2EC47163C7DE19NO
+https://reforger.armaplatform.com/workshop/6A2EC47163C7DE19
 # STW Boats Spawner
 https://reforger.armaplatform.com/workshop/69DEAA8B1AA2931E
 # STW Helo Spawner
@@ -438,3 +438,5 @@ https://reforger.armaplatform.com/workshop/6B1E700D6D499E8F
 https://reforger.armaplatform.com/workshop/6B22C633639D5C41
 # STWDACSubTasksInt
 https://reforger.armaplatform.com/workshop/6B22E39068449078
+# STWBuildingTargetAnnotationInt
+https://reforger.armaplatform.com/workshop/6B24CA8C68E4E1FD
